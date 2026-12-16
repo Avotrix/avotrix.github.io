@@ -1,0 +1,6 @@
+# Jekyll config for GitHub Pages
+include:
+  - Vulnerix
+  - Vulnerix/1.0.1
+  - Vulnerix/2.0
+  - Vulnerix/2.0.1
