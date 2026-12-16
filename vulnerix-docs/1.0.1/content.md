@@ -22,6 +22,20 @@ They weren't asking for a complex enterprise scanner — they just didn't want y
 We looked around. Nothing quite fit.
 So we built it ourselves.
 
+# What's New in v1.0.1
+
+First public release of Vulnerix.
+
+* **Tech stack matching**: register vendor, product and version; the CVE engine matches it against NVD and CERT-In data.
+* **Version-aware matching** using NVD version ranges, so only CVEs that affect your exact version are shown.
+* **Data fetchers**: `nvd_fetcher.py` for NVD, `cert_in_past_data_extract.py` and `daily_cert_extract.py` for CERT-In.
+* **Dashboard and Advisories** pages with matched vulnerabilities per user.
+* **Email notifications** for advisory alerts, contact form and demo requests (`send-email` edge function).
+* **Duplicate prevention** and **cascade delete** for tech stack entries.
+* Self-hosted on Supabase with Docker.
+
+---
+
 # Demo
 
 https://github.com/user-attachments/assets/2ebc7bae-6002-4256-91c9-f12d3b05a498
