@@ -86,6 +86,8 @@ def main():
                     f'                    <small>{desc}</small>\n'
                     f'                </a>\n            </li>\n            {MARKER}')
             index = index.replace(MARKER, item)
+            index = re.sub(r'<a href="\./[^"]*/" id="latest-docs">[^<]*</a>',
+                           f'<a href="./{ver}/" id="latest-docs">v{ver} documentation</a>', index)
         state[ver] = h
         changed = True
         print(f"{ver}: {'created' if new else 'updated'}")
