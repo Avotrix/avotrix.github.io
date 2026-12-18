@@ -19,7 +19,8 @@
 <body>
 <p><a href="../">&larr; All versions</a></p>
 <div id="c">Loading...</div>
-<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-<script>fetch('content.md').then(r=>r.text()).then(t=>{document.getElementById('c').innerHTML=marked.parse(t)})</script>
+<script src="../assets/vendor/marked-18.4.2.umd.js"></script>
+<script src="../assets/vendor/purify-3.5.1.min.js"></script>
+<script>fetch('content.md').then(r=>r.text()).then(t=>{document.getElementById('c').innerHTML=DOMPurify.sanitize(marked.parse(t))})</script>
 </body>
 </html>
